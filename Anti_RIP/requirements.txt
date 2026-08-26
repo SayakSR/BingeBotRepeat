@@ -1,0 +1,16 @@
+# --- Core pipeline (discover → hydrate → translate → extraction → reports) ---
+telethon>=1.34.0
+ollama>=0.4.0
+langdetect>=1.0.9
+pyahocorasick>=2.0.0
+requests>=2.31.0
+
+# --- Labeling stack (drivers/predict.py + drivers/single_test_sample.py) ---
+# Requires a CUDA-capable GPU; pin torch/unsloth to match your CUDA version —
+# follow https://docs.unsloth.ai/ or PyTorch “Get Started”.
+torch>=2.3.0
+transformers>=4.44.0
+peft>=0.11.0
+accelerate>=0.33.0
+bitsandbytes>=0.43.0
+unsloth

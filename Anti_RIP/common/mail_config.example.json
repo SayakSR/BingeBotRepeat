@@ -1,0 +1,6 @@
+{
+  "api_key": "<YOUR-API-KEY>",
+  "domain": "<YOUR-DOMAIN>",
+  "base_url": "https://api.mailgun.net",
+  "from_email": "AntiRIP Reports <YOUR-EMAIL>"
+}

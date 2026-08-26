@@ -1,0 +1,20 @@
+
+// Add rights holder name and email address here to report to, following the same format:
+[
+  {
+    "name": "Telegram Abuse",
+    "email": "abuse@example.com"
+  },
+  {
+    "name": "Right holder 1",
+    "email": "rights-notifications@example.com"
+  },
+  {
+    "name": "Right holder 2",
+    "email": "rights-notifications@example.com"
+  },
+  {
+    "name": "Right holder 3",
+    "email": "rights-notifications@example.com"
+  }
+]
