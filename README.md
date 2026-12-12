@@ -4,10 +4,6 @@ v2
 
 This repository accompanies the paper **Binge, Bot, Repeat: Unpacking the Ecosystem of Video Piracy on Telegram** and provides the implementation of **Anti-RIP**, along with analysis scripts and model artifacts for reproducibility.
 
-This copy is prepared for anonymous peer review. See
-[ANONYMIZATION_NOTES.md](ANONYMIZATION_NOTES.md) for the scope of the release
-and the handling of network identifiers.
-
 ## Repository structure
 
 | Directory | Contents |
