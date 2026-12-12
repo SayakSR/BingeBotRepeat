@@ -1,0 +1,17 @@
+# Generated Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Local environments and credentials
+.venv/
+.env
+.env.*
+!.env.example
+*.session
+*.session-journal
+*.session-wal
+*.session-shm
+Anti_RIP/drivers/config.json
+Anti_RIP/common/mail_config.json
+Anti_RIP/common/logs/
